@@ -1,5 +1,6 @@
 body {
     margin: 0;
+    background-color: url(Cool-Desktop-HD-Wallpaper-free-download-1.jpg), linear-gradient(20deg, crimson);
 }
 .links {
     margin-top: 0px;
@@ -8,10 +9,12 @@ body {
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: flex-end;
+    gap: 100px;
     background-color: aqua;
     flex-wrap: wrap;
     align-items: center;
+    position: sticky;
     
 }
 nav a {
@@ -23,4 +26,42 @@ nav a {
 }
 nav a:hover {
     text-decoration: underline;
+}
+.container-for-home {
+    display: flex;
+    justify-content: space-between;
+    margin: 90px;
+    background-color: green;
+    gap: 20px;
+}
+.right-home {
+    border: 5px solid green;
+    
+}
+.right-home img {
+    border-radius: 200px;
+    width: 700px;
+    height: 500px;
+}
+.left-home {
+    /* background-color: rgb(153, 152, 152); */
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: 50%;
+    left: 50px;
+
+}
+.left-home span {
+    font-size: 100px;
+    color: crimson;
+    font-weight: bold;
+
+}
+.left-home span:hover {
+    scale:inherit ;
+}
+.left-home p {
+    color: blue;
+    font-weight: 300;
+    font-size: 100px;
 }
