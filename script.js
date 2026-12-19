@@ -27,3 +27,15 @@ else {
 for(let i = 1; i <= 7; i++){
     console.log("I am sorry Verah" );
 }
+
+const Student = [
+    {names: "Joram", year: 1, course: "BSSE"},
+    {names: "Verah", year: 2, course: "CS"}
+]
+console.log(Student.names);
+Student.year = 2;
+console.log(Student.year);
+
+for(let i = 0; i < Student.length; i++){
+    console.log(Student[i].names + ", year " + Student[i].year + ", doing " + Student[i].course);
+}
