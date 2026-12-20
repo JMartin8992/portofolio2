@@ -17,6 +17,8 @@ body {
     display: flex;
     flex-direction: column;
 }
+
+/* nav-bar styles */
 header {
     display: flex;
     justify-content: space-between;
@@ -48,4 +50,64 @@ header {
     color: var(--accent-10);
     font-weight: bold;
     font-size: 20px;
+    transition: border-bottom .3s ease;
+}
+.links a:hover {
+    border-bottom: 2px solid var(--text-main);
+}
+
+/* home section styles  */
+.container-for-home {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    /* flex-wrap: wrap; this didn't help */
+    align-items: center;
+    margin: 20px;
+    padding: 20px;    /* well these really helped  */
+}
+.left-home {
+    color: var(--text-main);
+    font-size: 70px;
+}
+.left-home p {
+    margin: 4px;
+}
+.left-home span {
+    color: var(--accent-10);
+    transition: border-bottom .3s ease;
+}
+.left-home span:hover {
+    border-bottom: 2px solid var(--accent-10);
+    /* text-decoration: underline; */
+}
+.right-home {
+    overflow: hidden;
+    /* aspect-ratio: 1 / 2; */
+    border-radius: 50%;
+}
+.right-home img {
+    display: block;
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    /* object-position: top; u can place this back if u want to but me i had removed it */
+    border-radius: 50%;
+    border: 2px solid var(--accent-10);
+    transition: transform .5s ease-in-out;
+}
+.right-home img:hover {
+    transform: scale(1.4);
+    
+}
+
+
+
+
+
+
+@media (max-width: 440px) {
+    .container-for-home {
+        flex-direction: column;
+    }
 }
