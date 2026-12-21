@@ -115,10 +115,11 @@ header {
         flex-direction: column;
     }
     .logo {
-        flex-direction: column;
+        gap: 16px;
+        margin-right: 0;
     }
-    .links {
-        flex-direction: column;
+    .links a {
+        font-size: 14px;
     }
     .left-home {
         font-size: 2.5rem;
