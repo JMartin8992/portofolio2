@@ -69,7 +69,7 @@ header {
 }
 .left-home {
     color: var(--text-main);
-    font-size: 70px;
+    font-size: clamp(2.5rem, 5vw, 70px); /* clamp() lets your text grow and shrink too, but only between 40px and 70px. * */
 }
 .left-home p {
     margin: 4px;
@@ -89,8 +89,8 @@ header {
 }
 .right-home img {
     display: block;
-    width: 500px;
-    height: 500px;
+    width: min(500px, 38vw, 65vh);
+    height: min(500px, 38vw, 65vh); /* min() picks whichever value is smallest, so the photo never passes 500px, 38% of the screen's width or 65% of its height. */
     object-fit: cover;
     /* object-position: top; u can place this back if u want to but me i had removed it */
     border-radius: 50%;
@@ -111,10 +111,10 @@ header {
     .container-for-home {
         flex-direction: column;
     }
-    .header {
+    header {
         flex-direction: column;
     }
-    .logo {
+    .links {
         gap: 16px;
         margin-right: 0;
     }
@@ -124,11 +124,8 @@ header {
     .left-home {
         font-size: 2.5rem;
     }
-    /* .right-home {
-        /* width: 100%; * this didn't help 
-    } */
     .right-home img {
         width: 70vw;
-        height: 60vw;
+        height: 70vw;
     }
 }
