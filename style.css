@@ -47,13 +47,14 @@ header {
 }
 .links a {
     text-decoration: none;
-    color: var(--accent-10);
+    color: var(--text-main);
     font-weight: bold;
     font-size: 20px;
     transition: border-bottom .3s ease;
 }
 .links a:hover {
     border-bottom: 2px solid var(--text-main);
+    color: var(--accent-10);
 }
 
 /* home section styles  */
@@ -106,8 +107,27 @@ header {
 
 
 
-@media (max-width: 440px) {
+@media (max-width: 768px) {
     .container-for-home {
         flex-direction: column;
+    }
+    .header {
+        flex-direction: column;
+    }
+    .logo {
+        flex-direction: column;
+    }
+    .links {
+        flex-direction: column;
+    }
+    .left-home {
+        font-size: 2.5rem;
+    }
+    /* .right-home {
+        /* width: 100%; * this didn't help 
+    } */
+    .right-home img {
+        width: 70vw;
+        height: 60vw;
     }
 }
