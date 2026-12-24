@@ -40,3 +40,10 @@ for(let i = 0; i < Student.length; i++){
     console.log(Student[i].names + ", year " + Student[i].year + ", doing " + Student[i].course);
 }
 document.querySelector("h1").textContent = "Welcome aboard"
+
+let button = document.getElementById("button");
+let heading = document.querySelector("h1");
+
+button.addEventListener("click", function(){
+    heading.textContent = "U clicked the button";
+})
