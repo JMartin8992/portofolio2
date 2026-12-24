@@ -39,11 +39,23 @@ console.log(Student.year);
 for(let i = 0; i < Student.length; i++){
     console.log(Student[i].names + ", year " + Student[i].year + ", doing " + Student[i].course);
 }
-document.querySelector("h1").textContent = "Welcome aboard"
+document.querySelector("h1").textContent = "U are now in Light mode"
 
 let button = document.getElementById("button");
 let heading = document.querySelector("h1");
+let body = document.querySelector("body");
 
 button.addEventListener("click", function(){
-    heading.textContent = "U clicked the button";
+ //   heading.classList.toggle("heading");
+    
+    const dark = body.classList.toggle("body");;
+    
+    if(dark === true){
+        button.textContent = "Light Mode"
+        heading.textContent = "U changed to darkmode";
+    }
+    else {
+        button.textContent = "Dark Mode"
+        heading.textContent = "U changed to lightmode";
+    }
 })
