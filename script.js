@@ -59,3 +59,17 @@ button.addEventListener("click", function(){
         heading.textContent = "U changed to lightmode";
     }
 })
+
+let input = document.getElementById("name-input");
+let greetingBtn = document.getElementById("greeting-btn");
+let greeting = document.getElementById("greeting");
+
+
+greetingBtn.addEventListener("click", function(){
+    if(input.value === ""){
+        greeting.textContent = "Enter your name";
+    }
+    else {
+        greeting.textContent = "Hello " + input.value;
+    }
+});
