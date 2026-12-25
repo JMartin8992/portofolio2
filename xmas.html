@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERRY XMAS</title>
+    <style>
+        span {
+            background-color: grey;
+            padding: 5px;
+        }
+        .red {
+            background-color: red;
+        }
+        .green {
+            background-color: green;
+        }
+        .gold {
+            background-color: gold;
+        }
+        </style>
+</head>
+<body>
+    <button id="btn">Switch On</button>
+    <span id="red" >RED</span>
+    <span id="gold" >GOLD</span>
+    <span id="green" >GREEN</span>
+</body>
+    <script>
+        let btn = document.getElementById("btn");
+        let red = document.getElementById("red");
+        let gold = document.getElementById("gold");
+        let green = document.getElementById("green");
+        
+
+        btn.addEventListener("click", function(){
+       //   let reds =  red.classList.toggle("red");
+          gold.classList.toggle("gold");
+          green.classList.toggle("green");
+            red.classList.toggle("red");
+          
+          if(red.classList.contains("red")){
+              btn.textContent = "Switch Off";
+            }
+            else {
+                btn.textContent = "Switch On";
+            }
+        })
+
+
+
+
+    </script>
+</html>
+
+
+<!-- Christmas lights: make a page with a button and three round "bulbs", all off (grey).
+
+Clicking the button turns them on in red, gold and green.
+Clicking again turns them off.
+The button text switches between "Lights on" and "Lights off". -->

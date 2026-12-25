@@ -73,3 +73,40 @@ greetingBtn.addEventListener("click", function(){
         greeting.textContent = "Hello " + input.value;
     }
 });
+
+let list = document.getElementById("list");
+let listBtn = document.getElementById("list-btn");
+let removeBtn = document.getElementById("remove-btn");
+
+//for(let i = 0; i < 50; i++){
+    listBtn.addEventListener("click", function(){
+        const newlist = document.createElement("li");
+        newlist.textContent = "Verah";
+        list.appendChild(newlist);
+        newlist.style.color = "green";
+        newlist.addEventListener("click", function () {
+             newlist.remove();
+        });
+    })
+    removeBtn.addEventListener("click", function(){
+        const firstName = document.querySelector("#list li");
+        firstName.remove();
+    })
+
+    const paintBtn = document.getElementById("paint-btn");
+
+paintBtn.addEventListener("click", function () {
+  const items = document.querySelectorAll("#list li");
+
+  for (let i = 0; i < items.length; i++) {
+    items[i].style.color = "red";
+  }
+});
+
+input.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    greetingBtn.click();
+  }
+});
+
+//}
