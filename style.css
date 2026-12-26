@@ -204,9 +204,14 @@ header {
     overflow: hidden;
 } */
 .top img {
-    width: 100%;
+    /* width: 100%; */
     transition: transform .5s ease-in-out;
-    margin-bottom: auto;
+    /* margin-bottom: auto; */
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: top;
+
 }
 .top img:hover {
     transform: scale(1.14);
@@ -282,5 +287,9 @@ header {
     .skills {
         justify-content: center;
     }
+    #projects {
+    padding: 40px 20px;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+}
 
 }
