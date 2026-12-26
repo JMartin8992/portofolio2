@@ -146,7 +146,7 @@ header {
     font-weight: 400;
     max-width: 60ch;
 }
-.about-r .me {
+.me {
     margin: 5px;
     padding: 10px;
     background-color: var(--surface-30);
