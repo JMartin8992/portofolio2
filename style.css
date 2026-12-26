@@ -235,7 +235,18 @@ header {
     /* align-items: flex-start; */
     /* margin-top: 5px; */
     /* text-decoration: none; */
+    /* font-size: 1rem; */
+}
+.project-links a {
+    text-decoration: none;
+    /* display: flex; */
+    /* flex-direction: row; */
+    /* gap: 2px; */
+    color: var(--accent-10);
+    font-weight: bold;
     font-size: 1rem;
+    padding: 0 1rem;
+
 }
 
 
