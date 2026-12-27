@@ -253,6 +253,53 @@ header {
     padding: 0 1rem;
 
 }
+#contact {
+    /* max-width: 800px; */
+    width: 100%;
+
+}
+#contact h1 {
+    color: var(--text-main);
+    text-align: center;
+    font-weight: bold;
+    font-size: 4rem;
+    margin: 2rem 0 0 0;
+}
+#contact p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 200;
+    text-align: center;
+}
+#contact .email {
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: var(--accent-10);
+    font-weight: bolder;
+    font-size: 1rem;
+}
+#contact ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+#contact ul li {
+    list-style: none;
+    border: 2px solid var(--accent-10);
+    padding: 1rem;
+    border-radius: 50%;
+
+}
+#contact ul li a {
+    /* text-decoration: none; */
+    color: var(--accent-10);
+        display: block;
+    font-size: 40rem;
+
+}
+
 
 
 @media (max-width: 768px) {
