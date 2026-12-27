@@ -316,9 +316,10 @@ footer {
 footer p {
     text-align: center;
     color: var(--text-muted);
+
 }
 
-
+/* And i think this marke the end for now */
 
 @media (max-width: 768px) {
     .container-for-home {
