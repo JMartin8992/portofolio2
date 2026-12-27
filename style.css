@@ -263,7 +263,7 @@ header {
     text-align: center;
     font-weight: bold;
     font-size: 4rem;
-    margin: 2rem 0 0 0;
+    margin: 0rem 0 0 0;
 }
 #contact p {
     font-size: 1rem;
@@ -280,24 +280,42 @@ header {
     font-size: 1rem;
 }
 #contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 15px;
+    gap: 16px;
+    /* margin: auto; */
 }
 #contact ul li {
     list-style: none;
-    border: 2px solid var(--accent-10);
-    padding: 1rem;
-    border-radius: 50%;
-
 }
-#contact ul li a {
+/* #contact ul li a {
+    text-align: center;
+} */
+#contact ul li .fa-brands,.fa-solid {
     /* text-decoration: none; */
     color: var(--accent-10);
-        display: block;
-    font-size: 40rem;
-
+    border: 2px solid var(--text-muted);
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 1rem;
+    cursor: pointer;
+}
+#contact ul li .fa-brands:hover, .fa-solid:hover {
+    transform: translateY(-3px);
+    border: 2px solid var(--accent-10);
+}
+footer {
+    background-color: var(--surface-30);
+    margin-top: 2rem;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+footer p {
+    text-align: center;
+    color: var(--text-muted);
 }
 
 
@@ -337,6 +355,10 @@ header {
     #projects {
     padding: 40px 20px;
     font-size: clamp(2rem, 8vw, 3.5rem);
-}
+    }
+    #contact{
+    padding: 40px 20px;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    }
 
 }
