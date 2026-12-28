@@ -1,7 +1,12 @@
 * {
     box-sizing: border-box;
 }
-
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 80px;
+}
 :root {
   --bg-60: #0A192F;
   --surface-30: #112240;
